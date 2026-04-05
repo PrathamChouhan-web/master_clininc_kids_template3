@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+  
+  --color-surface: #fefae9;
+  --color-on-surface: #1d1c12;
+  --color-primary: #874e58;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006c51;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #10677c;
+  
+  --color-primary-container: #ffd9de;
+  --color-secondary-container: #8ff6cf;
+  --color-tertiary-container: #b3ebff;
+  
+  --color-primary-fixed: #ffd9de;
+  --color-secondary-fixed: #8ff6cf;
+  --color-tertiary-fixed: #b3ebff;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+}
+
+@layer components {
+  .comic-border {
+    @apply border-[3px] border-on-surface;
+  }
+  
+  .sticker-shadow {
+    @apply shadow-[6px_6px_0px_0px_rgba(29,28,18,1)];
+  }
+  
+  .sticker-shadow-sm {
+    @apply shadow-[4px_4px_0px_0px_rgba(29,28,18,1)];
+  }
+  
+  .press-interaction {
+    @apply transition-all active:translate-x-[4px] active:translate-y-[4px] active:shadow-none;
+  }
+}
+
+.text-gradient {
+  @apply text-primary italic;
+}
